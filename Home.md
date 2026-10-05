@@ -1,4 +1,4 @@
-**# Context & Problem Statement**
+# ** Context & Problem Statement**
 
 HealthSafe ingests continuous heart rate telemetry from thousands of patient wearables. The ingestion pipeline must be non-blocking, reliable, and decoupled from downstream processing to prevent network thread saturation, protect database stability, and allow multi-service event distribution (e.g. alert evaluation, live dashboards, audit logging).
 
